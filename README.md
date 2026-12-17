@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="azzcyber-research-banner.png" width="100%">
+</div>
+
+<div align="center">
   <img src="assets/azzcyber-research-banner.png" alt="AzzCyber Network Research Toolkit — Internet Background Radiation, Honeypots and Cyber Threat Intelligence" width="100%" />
 
   ![Research](https://img.shields.io/badge/RESEARCH-IBR%20%7C%20HONEYPOTS-8848C9?style=for-the-badge)
